@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VerboUse — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+      line-height: 1.6;
+      background: #FAF7F2;
+      color: #1A1713;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #131216; color: #F3F0EB; }
+      a { color: #A9B2FF; }
+      .meta, footer { color: #A39C93; }
+      hr { border-color: #343239; }
+    }
+    h1 { font-size: 1.85rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; }
+    .meta { color: #6B6358; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    a { color: #443BC8; }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    hr { border: none; border-top: 1px solid #E7E1D7; margin: 2rem 0; }
+    footer { color: #6B6358; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">VerboUse</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="support.html">Support</a>
+  </nav>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: December 18, 2026 &middot; Developer: Tianrui Wang</p>
+
+  <p>VerboUse is an offline-first Spanish verb lookup and practice app for Apple devices. This policy explains what data stays on your device and when information leaves your device at your request.</p>
+
+  <h2>1. Offline Learning &amp; No Tracking</h2>
+  <p>Dictionary lookups, verb conjugations, flashcards, scenario exercises, saved verbs, search history, answers, study goals, activity dates, and spaced-repetition schedules are processed and stored locally on your device. VerboUse has no user accounts, no advertising SDKs, and no third-party analytics or tracking.</p>
+
+  <p>Pronunciation uses installed system voices. VerboUse does not record your voice or request microphone access.</p>
+
+  <h2>2. Optional Online Tools (Bring Your Own Key)</h2>
+  <p>Core lookup, conjugation tables, flashcards, and built-in exercises work without any network connection or API key. Spanish Full Access unlocks custom connections. Your provider may charge you separately for requests. If you choose to configure an online provider in <strong>Settings &rarr; Language Tools</strong>, data is sent only when you explicitly initiate a request:</p>
+  <ul>
+    <li><strong>Connection tests</strong> check DeepL usage and available languages or send a short test prompt to your chosen AI model when you tap the test button.</li>
+    <li><strong>DeepL Translation:</strong> When you tap to translate a verb form, example sentence, gloss, usage note, or practice prompt, the selected text and language codes are sent to your configured HTTPS DeepL endpoint. Downloaded translations are cached locally on your device.</li>
+    <li><strong>AI Tutor (OpenAI-compatible or Anthropic-compatible):</strong> Before sending a conversation to your configured HTTPS endpoint, the app displays the destination host and asks for confirmation. Your prompt, recent conversation turns (up to 12 messages), and any selected verb entry context are sent to that endpoint. In Agent mode, read-only results from the local offline dictionary requested by the model are returned to that provider to answer your question.</li>
+  </ul>
+  <p>Your configured API provider processes and retains requests according to its own privacy policy and terms of service.</p>
+
+  <h2>3. API Keys &amp; In-App Purchases</h2>
+  <ul>
+    <li><strong>Keychain storage:</strong> API keys you enter are stored locally in your device's Keychain (<code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code>) and are sent only as authentication headers to the HTTPS endpoint you configured. Requests block credential-forwarding HTTP redirects.</li>
+    <li><strong>App Store purchases:</strong> The optional one-time <em>Spanish Full Access</em> purchase and purchase restoration are processed by Apple through StoreKit and the App Store. VerboUse does not collect or store payment card information.</li>
+  </ul>
+
+  <h2>4. Your Controls &amp; Data Deletion</h2>
+  <ul>
+    <li>Export your local learning records (history, saved verbs, answers, vocabulary progress, and review schedules) as JSON in <strong>Settings &rarr; Export learning data</strong>. API keys and AI Tutor chats are excluded from exports.</li>
+    <li>Delete your local learning history, answers, vocabulary progress, and review schedules in <strong>Settings &rarr; Clear learning data</strong>, or remove saved verbs and history in <strong>Library</strong>.</li>
+    <li>Disconnect any online provider (which deletes its Keychain key) or clear cached translations in <strong>Settings &rarr; Language Tools</strong>.</li>
+  </ul>
+
+  <h2>5. Contact</h2>
+  <p>For privacy questions or support requests, contact <a href="mailto:tian.r.king@gmail.com">tian.r.king@gmail.com</a> or visit our <a href="support.html">Support page</a>.</p>
+
+  <hr>
+  <footer>&copy; 2026 Tianrui Wang &middot; VerboUse</footer>
+</body>
+</html>
