@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "total": 294,
+  "total": 295,
   "documents": [
+    {
+      "id": "blog:2026-12-27-claude-persona-korea-kcb-kyc.md",
+      "kind": "blog",
+      "kindLabel": "開發誌",
+      "section": "開發誌",
+      "language": "zh-Hant",
+      "title": "从 Persona 各国合规差异看 Claude 的韩国 KCB 身份验证通道",
+      "description": "结合 Anthropic、Persona 与韩国《个人信息保护法》（PIPA）官方一手文档，拆解全球四类 KYC 合规路径差异、韩国 KCB 通道的技术特征，以及前端秒过与后端异步风控清算的双轨机制。",
+      "route": "/blog/claude-persona-korea-kcb-kyc",
+      "date": "2026-12-27",
+      "year": "2026",
+      "tags": [
+        "AI",
+        "技術深度"
+      ],
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Persona",
+        "KYC",
+        "South Korea",
+        "PIPA",
+        "RRN",
+        "KCB",
+        "Korea Digital ID",
+        "Inquiry Signals",
+        "风控"
+      ],
+      "image": "/img/blog/claude-persona-korea-kcb-kyc/cover.png"
+    },
     {
       "id": "blog:2026-11-20-rv1126b-underwater-color.mdx",
       "kind": "blog",
