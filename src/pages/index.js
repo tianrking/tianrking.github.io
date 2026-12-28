@@ -76,6 +76,9 @@ function HomepageHero() {
             <Link className={styles.secondaryAction} to="/explore/travel/#completed-heading">
               瀏覽旅行紀錄
             </Link>
+            <a className={styles.secondaryAction} href="https://w0x7ce.eu/robotics/">
+              深圳硬體 / Robotics <span aria-hidden="true">↗</span>
+            </a>
           </div>
           <form className={styles.heroSearch} role="search" aria-label="搜尋全站索引" action="/explore/library" onSubmit={(event) => {
             event.preventDefault();

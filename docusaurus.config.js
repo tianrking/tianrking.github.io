@@ -249,6 +249,11 @@ const config = {
           {to: '/databases', label: '資料庫', position: 'left'},
           {to: '/labs', label: '實驗場', position: 'left'},
           {
+            href: 'https://w0x7ce.eu/robotics/',
+            label: 'Robotics',
+            position: 'right',
+          },
+          {
             href: 'https://github.com/tianrking',
             label: 'GitHub',
             position: 'right',
@@ -294,6 +299,10 @@ const config = {
               {
                 label: '實驗場',
                 to: '/labs',
+              },
+              {
+                label: 'Robotics / Sourcing',
+                href: 'https://w0x7ce.eu/robotics/',
               },
               {
                 label: 'GitHub',
