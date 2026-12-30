@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tianrui Wang (w0x7ce) — Shenzhen Hardware Sourcing, Supplier Liaison &amp; Robotics Engineer</title>
+<meta name="description" content="Independent Robotics Prototyping &amp; Sourcing Engineer in Shenzhen. Source virtually any hardware from China, direct Mandarin supplier outreach, BOM consolidation, pre-shipment bench QA with video proof (Damiao, RobStride, HighTorque, Feetech), custom harnesses, and CNC/3D printing.">
+<link rel="canonical" href="https://w0x7ce.eu/robotics/">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tianrui Wang — Shenzhen Hardware Sourcing &amp; Robotics Partner">
+<meta property="og:description" content="Source, test, and consolidate hardware from Shenzhen—from actuators and custom harnesses to CNC/3D-printed parts and any China RFQ—with bench QA video proof before shipping.">
+<meta property="og:url" content="https://w0x7ce.eu/robotics/">
+<meta property="og:image" content="https://w0x7ce.eu/img/w0x7ce-social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tianrui Wang — Shenzhen Hardware Sourcing &amp; Robotics Partner">
+<meta name="twitter:description" content="Ex-Seeed Studio Robotics AE · Author of MotorBridge · BOM kitting, Mandarin supplier outreach, and pre-shipment bench QA in Shenzhen.">
+<meta name="twitter:image" content="https://w0x7ce.eu/img/w0x7ce-social-card.png">
+<style>
+  :root {
+    --ink: #0f172a;
+    --ink-soft: #1e293b;
+    --muted: #475569;
+    --subtle: #64748b;
+    --blue: #1d4ed8;
+    --blue-bright: #2563eb;
+    --blue-soft: #eff6ff;
+    --blue-border: #bfdbfe;
+    --surface: #f8fafc;
+    --surface-alt: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --green-bg: #f0fdf4;
+    --green-border: #bbf7d0;
+    --green-ink: #166534;
+    --amber-bg: #fffbeb;
+    --amber-border: #fde68a;
+    --amber-ink: #92400e;
+    --amber-text: #78350f;
+    --term-bg: #0b1120;
+    --term-bar: #131c31;
+    --term-border: #1e293b;
+    --radius: 10px;
+    --radius-sm: 7px;
+    --maxw: 1080px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; overflow-x: clip; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink-soft);
+    background: #ffffff;
+    line-height: 1.58;
+    -webkit-font-smoothing: antialiased;
+    font-variant-numeric: tabular-nums;
+    overflow-x: clip;
+  }
+  .wrap > *, .compare > *, .tiers > *, .calc-box > *, .qa-grid > *, .steps > *, .repo-list > *, .grid-3 > *, .cta-box > * {
+    min-width: 0;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 2px solid var(--blue-bright);
+    outline-offset: 2px;
+  }
+  code, pre {
+    font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  }
+  code {
+    font-size: 0.87em;
+    background: var(--surface-alt);
+    color: var(--ink);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+
+  /* Navigation */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: 800;
+    color: var(--ink);
+    font-size: 15px;
+    letter-spacing: -0.2px;
+    white-space: nowrap;
+  }
+  .brand:hover { text-decoration: none; }
+  .brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    background: var(--ink);
+    color: #fff;
+    font-family: "SF Mono", ui-monospace, monospace;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .brand span.sub { font-weight: 500; color: var(--subtle); font-size: 13px; }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 13.5px;
+    font-weight: 500;
+  }
+  .nav-links a { color: var(--muted); transition: color 0.15s ease; }
+  .nav-links a:hover { color: var(--ink); text-decoration: none; }
+  .nav-links a.nav-cta {
+    background: var(--ink);
+    color: #fff;
+    padding: 6px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.15s ease;
+  }
+  .nav-links a.nav-cta:hover { background: var(--blue); }
+
+  /* Hero with subtle blueprint grid */
+  .hero {
+    position: relative;
+    padding: 60px 0 44px;
+    border-bottom: 1px solid var(--border);
+    background-color: #fbfdff;
+    background-image:
+      linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 70% at 50% 0%, rgba(255,255,255,0) 0%, #ffffff 100%);
+    pointer-events: none;
+  }
+  .hero > .wrap { position: relative; z-index: 1; }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border: 1px solid var(--blue-border);
+    padding: 5px 11px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
+  }
+  h1 {
+    font-size: clamp(30px, 4.4vw, 44px);
+    line-height: 1.13;
+    font-weight: 800;
+    color: var(--ink);
+    letter-spacing: -0.9px;
+    max-width: 840px;
+    margin-bottom: 12px;
+  }
+  .hero-sub {
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--blue);
+    margin-bottom: 14px;
+  }
+  .oneliner {
+    font-size: 17px;
+    line-height: 1.62;
+    color: var(--muted);
+    max-width: 790px;
+    margin-bottom: 26px;
+  }
+  .oneliner strong { color: var(--ink); }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 34px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid var(--border-strong);
+    color: var(--ink);
+    background: #fff;
+    cursor: pointer;
+    font-family: inherit;
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+  }
+  .btn:hover { text-decoration: none; border-color: var(--ink); background: var(--surface); }
+  .btn-primary {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: #fff;
+  }
+  .btn-primary:hover { background: #1e40af; border-color: #1e40af; }
+  .btn-ghost {
+    background: transparent;
+    border-color: var(--border);
+    color: var(--muted);
+  }
+  .btn-ghost:hover { color: var(--ink); background: #fff; }
+
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .kpi {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--blue-bright);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .kpi-val { font-size: 17.5px; font-weight: 800; color: var(--ink); line-height: 1.22; margin-bottom: 4px; }
+  .kpi-lbl { font-size: 12.5px; color: var(--muted); line-height: 1.42; }
+
+  /* Sections */
+  section { padding: 54px 0; border-bottom: 1px solid var(--border); }
+  section.alt { background: #fafcff; }
+  section:last-of-type { border-bottom: none; }
+  .sec-head { margin-bottom: 26px; }
+  .sec-kicker {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.85px;
+    color: var(--blue);
+    margin-bottom: 5px;
+  }
+  h2 {
+    font-size: clamp(22px, 2.8vw, 27px);
+    font-weight: 800;
+    color: var(--ink);
+    letter-spacing: -0.4px;
+    margin-bottom: 7px;
+  }
+  .sec-desc { font-size: 14.5px; color: var(--muted); max-width: 740px; }
+
+  /* Agent vs Engineer Compare */
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 16px;
+  }
+  .cmp-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    background: var(--surface);
+  }
+  .cmp-card.pro {
+    background: var(--blue-soft);
+    border-color: var(--blue-border);
+    border-left: 4px solid var(--blue-bright);
+  }
+  .cmp-title {
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--subtle);
+    margin-bottom: 10px;
+  }
+  .cmp-card.pro .cmp-title { color: var(--blue); }
+  .cmp-list { list-style: none; font-size: 13.8px; line-height: 1.55; }
+  .cmp-list li { padding-left: 22px; position: relative; margin-bottom: 8px; color: var(--muted); }
+  .cmp-card.pro .cmp-list li { color: var(--ink); }
+  .cmp-list li:last-child { margin-bottom: 0; }
+  .cmp-list li::before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 800;
+  }
+  .cmp-card.con .cmp-list li::before { content: "×"; color: #94a3b8; }
+  .cmp-card.pro .cmp-list li::before { content: "✓"; color: #16a34a; }
+
+  /* Service Tiers */
+  .tiers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .tier {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .tier.featured {
+    border-color: var(--blue-bright);
+    box-shadow: 0 8px 26px rgba(37, 99, 235, 0.08);
+    position: relative;
+  }
+  .tier-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--blue);
+    background: var(--blue-soft);
+    border: 1px solid var(--blue-border);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .tier.featured .tier-tag { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .tier h3 { font-size: 18px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+  .tier-price { font-size: 22px; font-weight: 800; color: var(--ink); letter-spacing: -0.3px; }
+  .tier-note {
+    font-size: 12.5px;
+    color: var(--subtle);
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .tier ul { padding-left: 18px; font-size: 13.5px; color: var(--ink-soft); margin-bottom: 16px; }
+  .tier li { margin-bottom: 7px; line-height: 1.48; }
+  .tier-fit {
+    font-size: 12.5px;
+    color: var(--muted);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 12px;
+    line-height: 1.45;
+  }
+  .tier-fit strong { color: var(--ink); }
+
+  /* Interactive Fee Estimator */
+  .calc-box {
+    margin-top: 22px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    background: #fff;
+    padding: 22px 24px;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  .calc-title { font-size: 15.5px; font-weight: 800; color: var(--ink); margin-bottom: 4px; }
+  .calc-sub { font-size: 13px; color: var(--subtle); margin-bottom: 16px; }
+  .calc-grid { display: grid; grid-template-columns: 1fr 0.9fr 1.3fr; gap: 12px; align-items: end; }
+  .field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  .field input, .field select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--surface);
+    font-family: inherit;
+  }
+  .calc-out {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .calc-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .calc-row strong { color: var(--ink); }
+  .calc-total {
+    border-top: 1px solid var(--border-strong);
+    margin-top: 8px;
+    padding-top: 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 10px;
+  }
+  .calc-total span { font-size: 13px; font-weight: 700; color: var(--ink); }
+  .calc-total strong { font-size: 22px; font-weight: 800; color: var(--blue); }
+  .calc-disclaimer { font-size: 11.5px; color: var(--subtle); line-height: 1.42; margin-bottom: 10px; }
+
+  /* Hardware Table */
+  .tbl-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 680px; }
+  th {
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 700;
+    text-align: left;
+    padding: 11px 15px;
+    border-bottom: 1.5px solid var(--border-strong);
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  td {
+    padding: 11px 15px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    color: var(--ink-soft);
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #fcfdff; }
+  .pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2.5px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .pill-green { background: var(--green-bg); border: 1px solid var(--green-border); color: var(--green-ink); }
+  .pill-blue { background: var(--blue-soft); border: 1px solid var(--blue-border); color: var(--blue); }
+
+  /* QA Terminal Protocol */
+  .qa-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 18px;
+    align-items: stretch;
+  }
+  .terminal {
+    background: var(--term-bg);
+    border: 1px solid var(--term-border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .term-bar {
+    background: var(--term-bar);
+    padding: 9px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--term-border);
+  }
+  .term-dots { display: flex; gap: 6px; }
+  .term-dots span { width: 9px; height: 9px; border-radius: 50%; background: #334155; }
+  .term-dots span:nth-child(1) { background: #ef4444; }
+  .term-dots span:nth-child(2) { background: #f59e0b; }
+  .term-dots span:nth-child(3) { background: #22c55e; }
+  .term-label { font-size: 11.5px; color: #94a3b8; font-family: "SF Mono", ui-monospace, monospace; }
+  .terminal pre {
+    padding: 16px 18px;
+    font-size: 12.2px;
+    line-height: 1.62;
+    color: #e2e8f0;
+    overflow-x: auto;
+    margin: 0;
+    flex: 1;
+  }
+  .t-dim { color: #64748b; }
+  .t-cmd { color: #60a5fa; font-weight: 600; }
+  .t-ok { color: #4ade80; }
+  .t-key { color: #fbbf24; }
+
+  .qa-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: #fff;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .qa-card h3 { font-size: 16px; font-weight: 800; color: var(--ink); margin-bottom: 8px; }
+  .qa-checklist { list-style: none; font-size: 13.5px; color: var(--ink-soft); margin-bottom: 16px; }
+  .qa-checklist li {
+    padding: 6px 0 6px 22px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .qa-checklist li:last-child { border-bottom: none; }
+  .qa-checklist li::before {
+    content: "✓";
+    position: absolute;
+    left: 2px;
+    top: 6px;
+    color: var(--blue);
+    font-weight: 800;
+  }
+  .slip-preview {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    padding: 10px 13px;
+    font-family: "SF Mono", ui-monospace, monospace;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: var(--ink);
+    overflow-x: auto;
+  }
+  .slip-cap { font-size: 11.5px; color: var(--subtle); margin-top: 6px; }
+
+  /* 3-Step Workflow + Guardrails */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+  .step {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    background: #fff;
+  }
+  .step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 10px;
+  }
+  .step h3 { font-size: 15.5px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+  .step p { font-size: 13.5px; color: var(--muted); line-height: 1.52; }
+
+  .guardrails {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+  }
+  .guardrails h3 {
+    font-size: 13.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--amber-ink);
+    margin-bottom: 10px;
+  }
+  .guardrails-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 24px;
+    font-size: 13.3px;
+    color: var(--amber-text);
+    line-height: 1.5;
+  }
+
+  /* Repos & ICPs */
+  .repo-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .repo {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    background: #fff;
+    transition: border-color 0.15s ease;
+  }
+  .repo:hover { border-color: var(--blue-border); }
+  .repo-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+  }
+  .repo-name { font-weight: 700; font-size: 15px; color: var(--ink); }
+  .repo-name:hover { color: var(--blue); }
+  .repo-tag { font-size: 11.5px; color: var(--subtle); font-family: "SF Mono", ui-monospace, monospace; }
+  .repo p { font-size: 13.2px; color: var(--muted); line-height: 1.52; }
+  .repo-links { margin-top: 8px; font-size: 12.2px; display: flex; flex-wrap: wrap; gap: 10px; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .icp-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+  }
+  .icp-card h3 { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+  .icp-card p { font-size: 13.3px; color: var(--muted); line-height: 1.52; }
+  .icp-card strong { color: var(--ink); }
+
+  /* FAQ */
+  .faq-list { max-width: 820px; }
+  details.faq {
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+  }
+  details.faq:first-child { border-top: 1px solid var(--border); }
+  details.faq summary {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq summary::after {
+    content: "+";
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--blue);
+    flex-shrink: 0;
+  }
+  details.faq[open] summary::after { content: "−"; }
+  details.faq p {
+    margin-top: 9px;
+    font-size: 13.8px;
+    color: var(--muted);
+    line-height: 1.6;
+    max-width: 760px;
+  }
+
+  /* Contact CTA */
+  .cta-box {
+    background: var(--ink);
+    color: #f8fafc;
+    border-radius: 14px;
+    padding: 36px;
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 28px;
+    align-items: center;
+  }
+  .cta-box h2 { color: #fff; font-size: 25px; margin-bottom: 9px; }
+  .cta-box p { color: #cbd5e1; font-size: 14.5px; line-height: 1.6; margin-bottom: 18px; }
+  .cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cta-panel {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    font-size: 13.5px;
+    line-height: 1.85;
+  }
+  .copy-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  }
+  .copy-row:last-child { border-bottom: none; }
+  .copy-row span.lbl { color: #94a3b8; font-size: 12.5px; }
+  .copy-row a { color: #93c5fd; }
+  .copy-btn {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #f8fafc;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 2.5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+  }
+  .copy-btn:hover { background: rgba(255, 255, 255, 0.22); }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%) translateY(16px);
+    background: var(--ink);
+    color: #fff;
+    padding: 9px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+    z-index: 99;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* Footer */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 22px 0 38px;
+    font-size: 12.8px;
+    color: var(--subtle);
+  }
+  .foot-inner {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 14px; }
+  .foot-links a { color: var(--muted); }
+
+  /* Responsive */
+  @media (max-width: 920px) {
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .compare, .tiers, .calc-box, .qa-grid, .steps, .grid-3, .cta-box { grid-template-columns: 1fr; }
+    .repo-list, .guardrails-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 620px) {
+    .wrap { padding: 0 18px; }
+    .nav-inner { padding: 11px 18px; }
+    .nav-links a:not(.nav-cta) { display: none; }
+    .brand span.sub { display: none; }
+    .eyebrow { font-size: 11.5px; border-radius: 10px; }
+    .hero { padding: 40px 0 30px; }
+    section { padding: 40px 0; }
+    .kpi-grid, .calc-grid { grid-template-columns: 1fr; }
+    .cta-box { padding: 24px 20px; }
+    .copy-row { flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Primary navigation">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">TW</span>
+      Tianrui Wang <span class="sub">· w0x7ce · Shenzhen</span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#hardware">Supply Chain</a>
+      <a href="#qa">QA Protocol</a>
+      <a href="#proof">Proof</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">Send BOM / RFQ</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow"><span class="status-dot"></span> Shenzhen, China (UTC+8) · Open for BOM Kitting, Sourcing &amp; Bench QA</div>
+    <h1>Shenzhen Hardware Sourcing, Supplier Liaison &amp; Robotics Engineer</h1>
+    <div class="hero-sub">Ex-Seeed Studio Robotics AE · Author of MotorBridge · Production Firmware Engineer</div>
+    <p class="oneliner">
+      &ldquo;I help overseas teams and labs locate, vet, test, and consolidate <strong>virtually any hardware</strong> from Shenzhen&mdash;from robotics actuators and custom harnesses to AI wearables, sensors, PCBA, and CNC/3D-printed parts&mdash;handling direct Mandarin supplier outreach, procurement, and bench QA so your engineers stay focused on R&amp;D, not Taobao and customs.&rdquo;
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:tian.r.king@gmail.com?subject=Shenzhen%20Hardware%20Sourcing%20%2F%20Bench%20QA%20Inquiry">Email Your BOM or Part Request</a>
+      <a class="btn" href="./Tianrui_Wang_Robotics_Sourcing_OnePager_2026_EN.pdf" target="_blank" rel="noopener">1-Page Service Sheet (PDF)</a>
+      <a class="btn btn-ghost" href="./Tianrui_Wang_Shenzhen_Hardware_Partner_2026_EN.pdf" target="_blank" rel="noopener">Full 2-Page EN CV (PDF)</a>
+      <a class="btn btn-ghost" href="https://github.com/motorbridge/motorbridge" target="_blank" rel="noopener">MotorBridge ↗</a>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-val">Ex-Seeed Studio</div>
+        <div class="kpi-lbl">Robotics AE (2024.12–2026.06) &amp; XIAO/ESP32 Wiki (2022–2023)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">MotorBridge Stack</div>
+        <div class="kpi-lbl">Open-source Rust drivers for Damiao, RobStride, HighTorque &amp; Feetech</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">GitHub Portfolio</div>
+        <div class="kpi-lbl">Open-source embedded firmware, MotorBridge, SerialHub &amp; TwinDeck</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">107 Merged PRs</div>
+        <div class="kpi-lbl">76 public repos (83 external) incl. Marlin, OpenSCAD, COLMAP &amp; PCL</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section style="padding: 36px 0;">
+  <div class="wrap">
+    <div class="compare">
+      <div class="cmp-card con">
+        <div class="cmp-title">Generic Trading / Buying Agent</div>
+        <ul class="cmp-list">
+          <li>Forwards links without reading schematics, voltages, or bus specs</li>
+          <li>Ships sealed boxes directly—DOA boards or wrong revisions show up overseas</li>
+          <li>Can&rsquo;t flash firmware, set CAN/RS485 IDs, or debug connector pinouts</li>
+          <li>Slow back-and-forth when factories change materials or lead times slip</li>
+        </ul>
+      </div>
+      <div class="cmp-card pro">
+        <div class="cmp-title">Engineer on the Ground in Shenzhen</div>
+        <ul class="cmp-list">
+          <li>Reads your <strong>BOM, schematics, CAD &amp; firmware</strong> before ordering a single part</li>
+          <li><strong>Sources any hardware in China</strong> and calls factories/1688 sellers directly in Mandarin</li>
+          <li>Powers up actuators &amp; boards locally—<strong>15–30s labeled QA video</strong> before packing</li>
+          <li>Consolidates everything into one DHL / FedEx / SF shipment with <strong>one clean invoice</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Productized Services</div>
+      <h2>Three Clear Engagement Tiers</h2>
+      <p class="sec-desc">Transparent pricing structured around engineering deliverables—no vague &ldquo;agent fee&rdquo; guesswork. Start small with a single BOM consolidation, vendor inquiry, or bench-QA batch.</p>
+    </div>
+
+    <div class="tiers">
+      <div class="tier">
+        <div>
+          <div class="tier-tag">Tier L1 · Sourcing &amp; Kitting</div>
+          <h3>BOM Consolidation &amp; RFQ</h3>
+          <div class="tier-price">15% – 25%</div>
+          <div class="tier-note">of hardware cost · min. $100–$150 service fee / order</div>
+          <ul>
+            <li>Find <strong>any hardware</strong> &amp; buy across 1688, Taobao, LCSC, Huaqiangbei &amp; factories</li>
+            <li>Direct Mandarin supplier outreach, RFQ follow-up, MOQ checks &amp; procurement assistance</li>
+            <li>Spec verification: voltage, revision, gear ratio, connectors &amp; fastener sizing</li>
+            <li>Physical arrival check, ESD kitting, single consolidated box &amp; 1 invoice</li>
+          </ul>
+        </div>
+        <div class="tier-fit"><strong>Best for:</strong> Open-source builds (LeRobot, arms, hands), university lab grants, or locating &amp; procuring hard-to-find China hardware.</div>
+      </div>
+
+      <div class="tier featured">
+        <div>
+          <div class="tier-tag">Tier L2 · Most Popular</div>
+          <h3>Pre-Shipment Bench QA</h3>
+          <div class="tier-price">$10 – $30 / unit</div>
+          <div class="tier-note">per actuator/servo · or $50–$80 / hr for custom boards &amp; kits</div>
+          <ul>
+            <li>Live power-on smoke test at my Shenzhen workbench before air dispatch</li>
+            <li>Firmware flashing, CAN / RS485 / serial-bus ID assignment &amp; zero-offset setup</li>
+            <li>Communication verification via MotorBridge / vendor tools to catch DOA locally</li>
+            <li><strong>15–30s labeled QA video</strong> (with your name / order ID card) for sign-off</li>
+          </ul>
+        </div>
+        <div class="tier-fit"><strong>Best for:</strong> Damiao, RobStride, HighTorque, MyActuator, Feetech smart servos, custom control PCBs &amp; pre-configured robot kits.</div>
+      </div>
+
+      <div class="tier">
+        <div>
+          <div class="tier-tag">Tier L3 · DFM &amp; Prototyping</div>
+          <h3>Supply Chain Optimization</h3>
+          <div class="tier-price">$500 – $1,500 / mo</div>
+          <div class="tier-note">retainer · or project advisory fee + material markup</div>
+          <ul>
+            <li>Domestic drop-in alternates to reduce BOM cost or lead times</li>
+            <li>Shenzhen CNC, SLS/MJF/FDM 3D printing &amp; custom Molex/XT30/GH1.25 harnesses</li>
+            <li>On-site supplier follow-up, EVT/DVT sample bring-up &amp; schematic/GPIO debug</li>
+            <li>Small-batch pilot production &amp; community kit fulfillment oversight (10–100 sets)</li>
+          </ul>
+        </div>
+        <div class="tier-fit"><strong>Best for:</strong> Pre-Seed / Seed hardware &amp; robotics startups (3–10 eng.) and Kickstarter / Crowd Supply teams heading into fulfillment.</div>
+      </div>
+    </div>
+
+    <div class="calc-box" aria-label="Rough service fee estimator">
+      <div>
+        <div class="calc-title">Quick Service-Fee Ballpark Estimator</div>
+        <div class="calc-sub">Estimate L1 sourcing + optional L2 actuator bench QA fees before emailing your BOM.</div>
+        <div class="calc-grid">
+          <div class="field">
+            <label for="bomVal">Hardware Value ($ USD)</label>
+            <input id="bomVal" type="number" min="0" step="50" value="1200">
+          </div>
+          <div class="field">
+            <label for="qaUnits">L2 QA Units</label>
+            <input id="qaUnits" type="number" min="0" step="1" value="6">
+          </div>
+          <div class="field">
+            <label for="qaRate">L2 Rate ($ / unit)</label>
+            <select id="qaRate">
+              <option value="15">$15 / unit (basic ID)</option>
+              <option value="20" selected>$20 / unit (video QA)</option>
+              <option value="30">$30 / unit (complex)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="calc-out">
+        <div class="calc-row"><span>L1 Sourcing &amp; Kitting (~20%, min $125)</span><strong id="outL1">$240</strong></div>
+        <div class="calc-row"><span>L2 Pre-Shipment Bench QA</span><strong id="outL2">$120</strong></div>
+        <div class="calc-total"><span>Est. Service Fee</span><strong id="outTotal">$360</strong></div>
+        <div class="calc-disclaimer">Rough estimate only — excludes actual hardware cost, domestic freight, and DHL/FedEx/SF shipping (sensitive cargo quoted separately).</div>
+        <a id="calcMailto" class="btn btn-primary" style="width: 100%; font-size: 13px; padding: 8px 12px;" href="mailto:tian.r.king@gmail.com">Email This Estimate + BOM</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hardware">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Supply Chain Scope · Robotics Core + Any Hardware</div>
+      <h2>Hardware I Source, Contact Vendors For &amp; Validate</h2>
+      <p class="sec-desc">Robotics actuators and embedded hardware are backed by my public open-source stacks. Need <strong>any other component, module, enclosure, or factory contacted in Shenzhen/China</strong>? Send the spec or photo and I&rsquo;ll help track it down and procure it.</p>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">Category</th>
+            <th style="width: 44%;">Representative Hardware / Ecosystem</th>
+            <th style="width: 20%;">Bench Action</th>
+            <th style="width: 14%;">Track Record</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>CAN Joint Actuators</strong></td>
+            <td>Damiao (DM 3507–10010), RobStride (rs-00 to rs-06), HighTorque (<code>ht_can</code>), MyActuator, Hexfellow</td>
+            <td>ID setup, MIT/pos/vel smoke test, zero-point</td>
+            <td><span class="pill pill-green">MotorBridge</span></td>
+          </tr>
+          <tr>
+            <td><strong>Smart Bus Servos</strong></td>
+            <td>Feetech, FashionStar &amp; Dynamixel-compatible serial servos + controller boards</td>
+            <td>Bus scan, ID flash, range &amp; feedback check</td>
+            <td><span class="pill pill-green">Smart-Servo</span></td>
+          </tr>
+          <tr>
+            <td><strong>Compute / MCUs / FC</strong></td>
+            <td>Jetson carrier boards, ESP32 / XIAO, RP2040, GD32 / STM32, Zephyr/BLE wearables, PX4</td>
+            <td>Bring-up, firmware flash, GPIO &amp; OTA triage</td>
+            <td><span class="pill pill-green">Seeed / GitHub</span></td>
+          </tr>
+          <tr>
+            <td><strong>Custom Harnesses &amp; Power</strong></td>
+            <td>Molex, JST/GH1.25, XT30/XT60 built to drawing; CAN-USB dongles, DC-DC, BMS, Li-ion</td>
+            <td>Pinout &amp; continuity QC, power-rail check</td>
+            <td><span class="pill pill-blue">SZ Vendors</span></td>
+          </tr>
+          <tr>
+            <td><strong>Mechanical &amp; Printing</strong></td>
+            <td>CNC aluminum, SLS/MJF/FDM 3D prints, PCBA enclosures, bearings, fasteners, carbon tubes</td>
+            <td>Spec/tolerance check &amp; dry-fit kitting</td>
+            <td><span class="pill pill-blue">SZ Vendors</span></td>
+          </tr>
+          <tr>
+            <td><strong>Any Other Hardware &amp; RFQ</strong></td>
+            <td>Sensors, LiDAR, cameras, optics, audio/mic modules, marine/dive &amp; IoT gear, LCSC, direct factory inquiries</td>
+            <td>Find part, call supplier in CN &amp; assist buy</td>
+            <td><span class="pill pill-blue">Any SZ/CN Source</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="qa" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Anti-DOA Bench Protocol</div>
+      <h2>What Gets Verified Before Your Box Leaves Shenzhen</h2>
+      <p class="sec-desc">Every L2-tested actuator or board follows a repeatable checklist recorded on video beside a printed order slip so you see working hardware before we seal the carton.</p>
+    </div>
+
+    <!-- Optional: replace this protocol block or add real <img> tags (bench-motor-rig.jpg, bench-scope-debug.jpg, bench-kitting-qa.jpg) when ready -->
+    <div class="qa-grid">
+      <div class="terminal" role="region" aria-label="Example bench QA log">
+        <div class="term-bar">
+          <div class="term-dots"><span></span><span></span><span></span></div>
+          <div class="term-label">representative qa-log · motorbridge-cli</div>
+        </div>
+        <pre><span class="t-dim"># Step 1 — Bus scan on Shenzhen bench (CAN / RS485 / Serial)</span>
+<span class="t-cmd">$</span> motorbridge-cli scan --bus can0 --bitrate 1000000
+  <span class="t-ok">[FOUND]</span> id=0x01  vendor=damiao     model=DM4310  fw=v2.x
+  <span class="t-ok">[FOUND]</span> id=0x02  vendor=robstride  model=rs-02   fw=ok
+  <span class="t-ok">[FOUND]</span> id=0x03  vendor=hightorque model=ht_can  fw=ok
+
+<span class="t-dim"># Step 2 — Re-assign target IDs &amp; verify zero-point / telemetry</span>
+<span class="t-cmd">$</span> motorbridge-cli config --id 0x01 --set-id 0x11 --save
+  <span class="t-key">v_bus:</span> 24.1 V   <span class="t-key">temp:</span> 27 °C   <span class="t-key">zero_offset:</span> verified
+  <span class="t-ok">[PASS]</span> low-speed step &amp; feedback frame verified
+
+<span class="t-dim"># Step 3 — Record 15-30s one-take video + order ID card</span>
+  <span class="t-ok">[SENT]</span> qa_video_order_001.mp4 → awaiting client sign-off</pre>
+      </div>
+
+      <div class="qa-card">
+        <div>
+          <h3>Standard L2 Bench Sign-Off Checklist</h3>
+          <ul class="qa-checklist">
+            <li>Model suffix, voltage rating (24V / 48V), gear ratio &amp; connector match</li>
+            <li>Power-on current draw check &amp; visual inspection (no damaged pins/shafts)</li>
+            <li>Firmware flash, CAN / RS485 / serial ID assignment &amp; bus response check</li>
+            <li>Zero-offset verification &amp; light rotation / telemetry sanity check</li>
+            <li>15–30s one-take video beside your name / order ID slip sent for approval</li>
+            <li>ESD bagging + foam isolation (separating strong-magnet actuators)</li>
+          </ul>
+        </div>
+        <div>
+          <div class="slip-preview">
+            CLIENT: [Lab / Startup Name] &nbsp;|&nbsp; ORDER: #SZ-001<br>
+            DATE: YYYY-MM-DD &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp; QTY: 6 pcs<br>
+            IDs FLASHED: 0x01–0x06 &nbsp;&nbsp;&nbsp;&nbsp;|&nbsp; STATUS: BENCH PASS
+          </div>
+          <div class="slip-cap">Representative QA slip shown in each pre-shipment video.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="workflow">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">How We Work</div>
+      <h2>Simple 3-Step Process &amp; Standard Guardrails</h2>
+      <p class="sec-desc">Built from Day 1 to keep turnaround fast, documentation clean for university or startup accounting, and shipping surprises out of the quote.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Share BOM, Photo, or Spec</h3>
+        <p>Email your BOM spreadsheet, GitHub repo, product photo, or drawing. Simple BOMs get a free ballpark estimate. Confirm exact revisions, quantities, L1/L2/L3 scope, and whether you need vendor outreach.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Source, Inspect &amp; Video QA</h3>
+        <p>Once approved and prepaid, I source locally in Shenzhen, follow up with factories in Mandarin, run firmware/ID setup and bench tests, and send a 15–30s labeled QA video for confirmation.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Consolidate &amp; Express Ship</h3>
+        <p>After your &ldquo;looks good to ship,&rdquo; everything is ESD-packed into one consolidated parcel and dispatched via DHL, FedEx, or SF Express (typically 3–5 business days transit) with tracking &amp; invoice.</p>
+      </div>
+    </div>
+
+    <div class="guardrails">
+      <h3>Commercial Terms &amp; Risk Guardrails</h3>
+      <div class="guardrails-grid">
+        <div><strong>• Quotes &amp; Sourcing Deposit:</strong> Quick range estimates for simple BOMs are free. Complex multi-dozen-line BOMs requiring full alternate-part research take a <strong>$50–$100 Sourcing Deposit</strong>, credited toward your order.</div>
+        <div><strong>• Payment Terms:</strong> Orders under <strong>$3,000</strong> are <strong>100% prepaid</strong> (goods + estimated shipping)—no inventory financing. Custom tooling / batch runs follow <strong>50% deposit + 50% pre-shipment</strong>.</div>
+        <div><strong>• DOA Prevention:</strong> Every L2-tested actuator or board gets a <strong>15–30s video</strong> showing live power-on/ID response beside a card with your name or order number before sealing the box.</div>
+        <div><strong>• Sensitive Cargo Pre-Check:</strong> Lithium batteries and large strong-magnet brushless motors require special air-freight channels. Always checked with forwarders up front so shipping quotes stay accurate.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proof" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Verifiable Engineering Proof</div>
+      <h2>Public Code, Docs &amp; Production Hardware Record</h2>
+      <p class="sec-desc">Everything below is public and verifiable. Need the broader hardware + app + ecosystem background? Download the <a href="./Tianrui_Wang_Shenzhen_Hardware_Partner_2026_EN.pdf" target="_blank" rel="noopener">full 2-page EN resume (PDF)</a>.</p>
+    </div>
+
+    <div class="repo-list">
+      <div class="repo">
+        <div class="repo-head">
+          <a class="repo-name" href="https://github.com/motorbridge/motorbridge" target="_blank" rel="noopener">MotorBridge Organization ↗</a>
+          <span class="repo-tag">Rust · C ABI · Python · MCP</span>
+        </div>
+        <p>Unified actuator control stack covering <strong>Damiao, RobStride, HighTorque, MyActuator &amp; Hexfellow</strong>, plus smart servos (<strong>Feetech &amp; Dynamixel</strong>), web UI diagnostics, ESP32 CAN bridge, ROS 2/DDS bridge, and MCP agent server.</p>
+        <div class="repo-links">
+          <a href="https://github.com/motorbridge/motorbridge-smart-servo" target="_blank" rel="noopener">smart-servo ↗</a>
+          <a href="https://github.com/motorbridge/motorbridge-studio" target="_blank" rel="noopener">studio ↗</a>
+          <a href="https://github.com/motorbridge/motorbridge-esp32" target="_blank" rel="noopener">esp32 ↗</a>
+          <a href="https://github.com/motorbridge/motorbridge-ros2" target="_blank" rel="noopener">ros2 ↗</a>
+          <a href="https://github.com/motorbridge/motorbridge-agent" target="_blank" rel="noopener">agent (MCP) ↗</a>
+        </div>
+      </div>
+
+      <div class="repo">
+        <div class="repo-head">
+          <a class="repo-name" href="https://github.com/Seeed-Studio/wiki-documents" target="_blank" rel="noopener">Seeed Studio Robotics Wiki ↗</a>
+          <span class="repo-tag">2022–2026 Public Docs</span>
+        </div>
+        <p>Authored reproducible English onboarding guides &amp; demos for RobStride / HighTorque actuators, Reachy Mini, LeRobot, Jetson-controlled PX4, and XIAO ESP32S3—standardizing wiring, bus checks, and troubleshooting.</p>
+      </div>
+
+      <div class="repo">
+        <div class="repo-head">
+          <a class="repo-name" href="https://github.com/tianrking/serialhub" target="_blank" rel="noopener">ATS3085S · SerialHub · TwinDeck · ESPClaw ↗</a>
+          <span class="repo-tag">Wearables &amp; Debug Tooling</span>
+        </div>
+        <p>Shipped <strong>ATS3085S</strong> Zephyr/BLE/Cat.1 AI recorder firmware (schematic &amp; GPIO root-cause debugging), <strong>SerialHub</strong> (shared board serial logs), <strong>TwinDeck</strong> (3D robot/BLE debug console), <strong>ESPClaw</strong> (Seeed Projects), and <strong>BLE Analyzer Pro RS</strong>.</p>
+      </div>
+
+      <div class="repo">
+        <div class="repo-head">
+          <a class="repo-name" href="https://github.com/search?q=is%3Apr+author%3Atianrking+is%3Amerged+is%3Apublic&amp;type=pullrequests" target="_blank" rel="noopener">107 Public Merged PRs ↗</a>
+          <span class="repo-tag">76 Repos · 83 External</span>
+        </div>
+        <p>Upstream fixes across <strong>Marlin</strong> (stepper current underflow), <strong>OpenSCAD</strong>, <strong>COLMAP</strong>, <strong>PCL</strong>, <strong>Betaflight</strong>, <strong>LVGL</strong>, <strong>Jumper</strong> (Colab T4 sim + ONNX guide), <strong>Meetily</strong>, and <strong>OpenFang</strong> (Rust MQTT).</p>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top: 22px;">
+      <div class="icp-card">
+        <h3>University Labs &amp; PhDs</h3>
+        <p>Grant-funded teams short on time who want a China-sourced BOM consolidated onto <strong>one clean invoice</strong> without fighting Taobao accounts or wrong motor revisions.</p>
+      </div>
+      <div class="icp-card">
+        <h3>Pre-Seed / Seed Startups</h3>
+        <p>3–10 person robotics or hardware teams focused on algorithms/product who need a part-time <strong>Shenzhen hardware eyes-and-hands partner</strong> for sourcing, outreach &amp; QA.</p>
+      </div>
+      <div class="icp-card">
+        <h3>Open-Source &amp; Crowdfunding</h3>
+        <p>LeRobot, arm/hand, and Kickstarter / Crowd Supply creators who want reliable <strong>small-batch kit sourcing, flashing &amp; fulfillment</strong> without stalling R&amp;D.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">FAQ</div>
+      <h2>Common Questions From Overseas Teams</h2>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>Can you help source non-robotics hardware or call a Chinese supplier directly?</summary>
+        <p>Yes. Robotics actuators and embedded hardware are my deepest proof, not a hard limit. If you need sensors, optics, AI wearable enclosures, marine/dive accessories, PCBA quotes, custom cables, or direct Mandarin follow-up with a 1688/factory supplier to confirm specs, MOQ, or lead time, send the link or photo and I&rsquo;ll let you know right away if I can take it on.</p>
+      </details>
+      <details class="faq">
+        <summary>How do university labs handle payment and invoices?</summary>
+        <p>Everything is consolidated into one itemized Commercial Invoice (hardware cost, domestic shipping, L1/L2 service fees, and international express freight). Payment rails are confirmed before ordering so your lab grant or startup accounting team has clean paperwork.</p>
+      </details>
+      <details class="faq">
+        <summary>How do you handle lithium batteries or strong-magnet brushless motors?</summary>
+        <p>Lithium packs and large strong-magnet actuators count as sensitive air-freight cargo and cannot ride standard general-cargo rates. I check exact weight, magnet strength, and battery specs with freight forwarders <em>before</em> giving you a final shipping quote so there are no surprise surcharges.</p>
+      </details>
+      <details class="faq">
+        <summary>How do I know the motors or boards actually worked before shipping?</summary>
+        <p>Every L2-tested batch includes a 15–30 second one-take video recorded at my Shenzhen bench showing power-on, CAN/RS485/serial ID scan, and light actuation beside a printed card with your name or order number. Boxes are sealed only after you confirm.</p>
+      </details>
+      <details class="faq">
+        <summary>What does a typical first order look like?</summary>
+        <p>Most teams start small ($500–$2,000) with one BOM kitting + actuator bench-QA batch to verify communication, testing quality, and DHL/FedEx transit speed before expanding into custom harnesses, CNC/3D printing, or a monthly L3 retainer.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding: 20px 0 54px;">
+  <div class="wrap">
+    <div class="cta-box">
+      <div>
+        <h2>Need hardware found, contacted, or tested in Shenzhen?</h2>
+        <p>Send a BOM spreadsheet, GitHub repo, product photo, or supplier question—happy to run a fast Shenzhen price, lead-time, compatibility, or factory-outreach sanity check.</p>
+        <div class="cta-btns">
+          <a class="btn btn-primary" href="mailto:tian.r.king@gmail.com?subject=Shenzhen%20Hardware%20Sourcing%20%2F%20Bench%20QA%20Inquiry">Email tian.r.king@gmail.com</a>
+          <a class="btn" style="background: rgba(255,255,255,0.1); color:#fff; border-color: rgba(255,255,255,0.25);" href="./Tianrui_Wang_Robotics_Sourcing_OnePager_2026_EN.pdf" target="_blank" rel="noopener">1-Page PDF Sheet</a>
+        </div>
+      </div>
+      <div class="cta-panel">
+        <div class="copy-row">
+          <div><span class="lbl">Email:</span> <a href="mailto:tian.r.king@gmail.com">tian.r.king@gmail.com</a></div>
+          <button type="button" class="copy-btn" data-copy="tian.r.king@gmail.com">Copy</button>
+        </div>
+        <div class="copy-row">
+          <div><span class="lbl">WeChat:</span> <strong style="color:#fff; font-family: ui-monospace, monospace;">w0x7ce</strong></div>
+          <button type="button" class="copy-btn" data-copy="w0x7ce">Copy</button>
+        </div>
+        <div class="copy-row">
+          <div><span class="lbl">GitHub:</span> <a href="https://github.com/tianrking" target="_blank" rel="noopener">github.com/tianrking</a></div>
+          <a class="copy-btn" href="https://github.com/motorbridge" target="_blank" rel="noopener" style="text-decoration:none;">MotorBridge</a>
+        </div>
+        <div class="copy-row">
+          <div><span class="lbl">Blog &amp; Notes:</span> <a href="https://w0x7ce.eu/" target="_blank" rel="noopener">w0x7ce.eu</a></div>
+          <a class="copy-btn" href="https://space.bilibili.com/10065982" target="_blank" rel="noopener" style="text-decoration:none;">Bilibili</a>
+        </div>
+        <!-- Add exact verified X & LinkedIn URLs here once provided:
+        <div class="copy-row">
+          <div><span class="lbl">X / LinkedIn:</span> <a href="YOUR_X_URL" target="_blank" rel="noopener">X</a> · <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a></div>
+        </div>
+        -->
+        <div class="copy-row">
+          <div><span class="lbl">Location:</span> Shenzhen, China (UTC+8) · US Visa</div>
+          <span style="font-size:12px; color:#94a3b8;">EN / CN / ES</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div>Tianrui Wang (w0x7ce) · Independent Robotics Prototyping &amp; Hardware Sourcing Engineer · Shenzhen</div>
+    <div class="foot-links">
+      <a href="https://w0x7ce.eu/">Blog &amp; Notes</a>
+      <a href="https://github.com/tianrking" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/motorbridge" target="_blank" rel="noopener">MotorBridge</a>
+      <a href="https://space.bilibili.com/10065982" target="_blank" rel="noopener">Bilibili</a>
+      <a href="./Tianrui_Wang_Robotics_Sourcing_OnePager_2026_EN.pdf" target="_blank" rel="noopener">1-Page PDF</a>
+      <a href="./Tianrui_Wang_Shenzhen_Hardware_Partner_2026_EN.pdf" target="_blank" rel="noopener">Full CV (PDF)</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+<script>
+(function () {
+  var bomEl = document.getElementById('bomVal');
+  var unitsEl = document.getElementById('qaUnits');
+  var rateEl = document.getElementById('qaRate');
+  var outL1 = document.getElementById('outL1');
+  var outL2 = document.getElementById('outL2');
+  var outTotal = document.getElementById('outTotal');
+  var mailBtn = document.getElementById('calcMailto');
+
+  function fmt(n) {
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+
+  function updateEstimate() {
+    var bom = Math.max(0, parseFloat(bomEl.value) || 0);
+    var units = Math.max(0, parseInt(unitsEl.value, 10) || 0);
+    var rate = Math.max(0, parseFloat(rateEl.value) || 0);
+
+    var l1 = bom > 0 ? Math.max(125, bom * 0.20) : 0;
+    var l2 = units * rate;
+    var total = l1 + l2;
+
+    outL1.textContent = fmt(l1);
+    outL2.textContent = fmt(l2);
+    outTotal.textContent = fmt(total);
+
+    var subj = 'Shenzhen Sourcing Estimate — ' + fmt(bom) + ' BOM / ' + units + ' L2 units';
+    var body =
+      'Hi Tianrui,\n\n' +
+      'I used the estimator on w0x7ce.eu/robotics/:\n' +
+      '- Est. hardware value: ' + fmt(bom) + '\n' +
+      '- L2 bench QA units: ' + units + ' (@ $' + rate + '/unit)\n' +
+      '- Rough service fee ballpark: ' + fmt(total) + ' (excl. hardware & shipping)\n\n' +
+      'Here is my BOM / GitHub link / part request:\n[paste here]\n\n' +
+      'Shipping destination: [city, country]\n';
+    mailBtn.href =
+      'mailto:tian.r.king@gmail.com?subject=' +
+      encodeURIComponent(subj) +
+      '&body=' +
+      encodeURIComponent(body);
+  }
+
+  [bomEl, unitsEl, rateEl].forEach(function (el) {
+    el.addEventListener('input', updateEstimate);
+    el.addEventListener('change', updateEstimate);
+  });
+  updateEstimate();
+
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('show'); }, 1800);
+  }
+
+  document.querySelectorAll('button.copy-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var val = btn.getAttribute('data-copy');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).then(function () {
+          showToast('Copied: ' + val);
+        }).catch(function () {
+          showToast('Copy: ' + val);
+        });
+      } else {
+        showToast('Copy: ' + val);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>

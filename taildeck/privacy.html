@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TailDeck — Privacy Policy / 隐私政策</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: #0a0c12;
+      color: #e6ecf8;
+      line-height: 1.65;
+      padding: 32px 20px;
+    }
+    main { max-width: 820px; margin: 0 auto; }
+    h1, h2 { color: #ffffff; }
+    .card {
+      background: #131722;
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .muted { color: #9aa7c0; font-size: 14px; }
+    a { color: #22d3ee; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>TailDeck Privacy Policy / 隐私政策</h1>
+    <p class="muted">Effective Date / 生效日期: December 15, 2026 · Bundle ID: <code>eu.w0x7ce.taildeck</code></p>
+
+    <section class="card">
+      <h2>English</h2>
+      <p><strong>Zero Data Collection:</strong> TailDeck does not collect, store, track, sell, or transmit any personal data, usage analytics, crash telemetry, or device identifiers to the developer or any third party.</p>
+      <ul>
+        <li><strong>End-to-End Encrypted P2P Transport:</strong> All remote terminal (SSH/PTY), SFTP file transfers, Web preview traffic, and Agent Bridge MCP/REST calls travel directly between your own devices over userspace WireGuard (Tailcat). No central TailDeck cloud server or relay logs your content.</li>
+        <li><strong>On-Device Credentials:</strong> SSH private keys, SSH passwords, trusted host key fingerprints (TOFU), and Agent Bridge bearer tokens are stored strictly inside your device's iOS Keychain (<code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code>).</li>
+        <li><strong>Opt-In Hardware &amp; PIM Permissions:</strong> Camera, Photos, Microphone, Location, Motion, Bluetooth, Calendar, Reminders, Contacts, Media Library, Local Network, and Face ID are requested only when you explicitly enable the corresponding capability toggle or initiate an action, and are transmitted only to your authorized peer device.</li>
+        <li><strong>In-App Purchases:</strong> Purchases and subscriptions are processed solely by Apple StoreKit 2 without third-party payment or analytics SDKs.</li>
+      </ul>
+      <p>Contact: <a href="mailto:tienjuiwong@gmail.com">tienjuiwong@gmail.com</a></p>
+    </section>
+
+    <section class="card">
+      <h2>简体中文</h2>
+      <p><strong>零数据收集承诺：</strong>TailDeck 不会向开发者或任何第三方收集、存储、追踪、出售或上传任何个人数据、使用行为分析、崩溃遥测或设备标识符。</p>
+      <ul>
+        <li><strong>端到端加密点对点传输：</strong>所有远程 SSH/PTY 终端、SFTP 文件传输、Web 预览流量以及 Agent Bridge MCP/REST 调用均通过纯用户态 WireGuard（Tailcat）在您的自有设备之间点对点加密流转，开发者不运营任何收集或日志留存服务器。</li>
+        <li><strong>端侧安全凭据存储：</strong>SSH 私钥、SSH 密码、TOFU 主机公钥指纹及 Agent Bridge 鉴权令牌仅保存在本机 iOS Keychain 中，绝不上传云端。</li>
+        <li><strong>按需授权的系统权限：</strong>相机、相册、麦克风、定位、运动传感器、蓝牙、日历、提醒事项、通讯录、媒体库、本地网络及 Face ID 均严格在您主动开启对应开关或触发功能时请求，且数据仅发送至您授权的对端设备。</li>
+        <li><strong>应用内购买：</strong>所有内购与订阅均通过 Apple StoreKit 2 完成，未接入任何第三方支付或统计 SDK。</li>
+      </ul>
+      <p>联系邮箱：<a href="mailto:tienjuiwong@gmail.com">tienjuiwong@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
