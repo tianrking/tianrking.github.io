@@ -249,6 +249,11 @@ const config = {
           {to: '/databases', label: '資料庫', position: 'left'},
           {to: '/labs', label: '實驗場', position: 'left'},
           {
+            to: '/hire',
+            label: 'Hire / Retainer',
+            position: 'right',
+          },
+          {
             href: 'https://w0x7ce.eu/robotics/',
             label: 'Robotics',
             position: 'right',
